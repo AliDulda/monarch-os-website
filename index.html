@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080711">
+<meta name="description" content="MoNarch OS: Gizlilik, güvenlik ve yapay zekâ odaklı yeni nesil işletim sistemi projesi.">
+<title>MoNarch OS — A New Vision</title>
+<style>
+:root {
+  --bg:#080711;
+  --panel:rgba(25,19,43,.78);
+  --purple:#963cff;
+  --light:#c18aff;
+  --text:#f6f1ff;
+  --muted:#aaa1bd;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;overflow-x:hidden
+}
+a{color:inherit;text-decoration:none}
+header{
+  position:sticky;top:0;z-index:10;
+  background:rgba(8,7,17,.88);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid #302044;
+}
+nav{
+  max-width:1200px;margin:auto;padding:16px 22px;
+  display:flex;align-items:center;justify-content:space-between
+}
+.logo{font-size:23px;font-weight:800;letter-spacing:-1px}
+.logo span{color:var(--purple)}
+.links{display:flex;gap:23px;font-size:13px;color:#d1c8e1}
+.links a:hover{color:var(--light)}
+.menu{display:none;background:none;border:1px solid #62408b;color:white;padding:8px 12px;border-radius:9px}
+.hero{
+  min-height:570px;padding:100px 7%;
+  display:flex;align-items:center;
+  background:
+  radial-gradient(ellipse at 75% 45%,rgba(117,35,220,.28),transparent 42%),
+  radial-gradient(ellipse at 15% 90%,rgba(67,30,130,.18),transparent 45%);
+}
+.hero-inner{max-width:1200px;margin:auto;width:100%}
+.eyebrow{color:var(--light);letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(48px,8vw,94px);line-height:1.03;margin:20px 0}
+h1 span{color:var(--purple)}
+.subtitle{font-size:clamp(18px,2.5vw,25px);color:#ddd4ec}
+.description{max-width:560px;color:var(--muted);margin:18px 0 30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn{
+  padding:13px 22px;border-radius:30px;font-weight:bold;
+  display:inline-block;border:1px solid #7540b1
+}
+.primary{background:linear-gradient(110deg,#a13cff,#6416c9);border:0}
+.secondary{background:rgba(255,255,255,.03)}
+.status{
+  max-width:1100px;margin:-35px auto 65px;
+  padding:25px;display:grid;grid-template-columns:1.3fr 1fr 1fr;
+  gap:20px;background:var(--panel);border:1px solid #58318a;
+  border-radius:20px;backdrop-filter:blur(18px)
+}
+.status strong{display:block;font-size:22px}
+.status small{color:var(--muted)}
+section{max-width:1150px;margin:0 auto;padding:65px 24px}
+.section-title{font-size:34px;margin-bottom:10px}
+.section-desc{color:var(--muted);margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+  padding:25px;border-radius:18px;
+  background:var(--panel);border:1px solid #302344;
+  transition:.25s
+}
+.card:hover{transform:translateY(-5px);border-color:var(--purple)}
+.symbol{font-size:30px;color:var(--light);margin-bottom:15px}
+.card p{color:var(--muted);font-size:14px;margin-top:9px}
+.updates{border-left:2px solid #7837bd;padding-left:24px}
+.update{margin:22px 0}
+.update small{color:var(--light)}
+.update p{color:var(--muted)}
+.banner{
+  margin:30px 0;padding:35px;border-radius:20px;
+  background:linear-gradient(120deg,#35105e,#171027);
+  border:1px solid #7440a8
+}
+footer{
+  border-top:1px solid #302044;padding:30px 20px;
+  text-align:center;color:var(--muted);font-size:13px
+}
+@media(max-width:760px){
+  .links{display:none;position:absolute;top:65px;left:0;right:0;
+    padding:22px;background:#100c1c;flex-direction:column}
+  .links.open{display:flex}
+  .menu{display:block}
+  .hero{min-height:500px;padding:75px 24px}
+  .status{margin:-20px 18px 35px;grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  section{padding:48px 20px}
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+  <a class="logo" href="#">♛ MoNarch<span> OS</span></a>
+  <button class="menu" onclick="document.querySelector('.links').classList.toggle('open')">MENÜ</button>
+  <div class="links">
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#proje">Proje</a>
+    <a href="#ozellikler">Özellikler</a>
+    <a href="#gelisim">Geliştirme</a>
+    <a href="#yolharitasi">Yol Haritası</a>
+  </div>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="anasayfa">
+  <div class="hero-inner">
+    <div class="eyebrow">THE NEXT GENERATION OS PROJECT</div>
+    <h1>MoNarch <span>OS</span></h1>
+    <div class="subtitle">A New Vision for Mobile Computing.</div>
+    <p class="description">
+      Gizlilik, güvenlik ve yapay zekâ odaklı yeni nesil işletim sistemi projesi.
+      Daha özgür ve daha güvenli bir dijital gelecek için geliştiriliyor.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="#proje">Projeyi Keşfet →</a>
+      <a class="btn secondary" href="#gelisim">Gelişimi Takip Et</a>
+    </div>
+  </div>
+</div>
+
+<div class="status" id="proje">
+  <div><small>PROJE SÜRÜMÜ</small><strong>EXE 1</strong><small>Aktif geliştirme aşamasında</small></div>
+  <div><small>MİMARİ</small><strong>ARM64</strong><small>Kernel prototipi</small></div>
+  <div><small>ODAK NOKTASI</small><strong>Privacy First</strong><small>Gizlilik ve güvenlik</small></div>
+</div>
+
+<section id="ozellikler">
+  <h2 class="section-title">MoNarch Vizyonu</h2>
+  <p class="section-desc">Birbirini tamamlayan teknolojilerle yeni bir işletim sistemi mimarisi.</p>
+  <div class="cards">
+    <article class="card">
+      <div class="symbol">⌘</div><h3>MoNarch Kernel</h3>
+      <p>İşlem yönetimi, zamanlayıcı, bellek yönetimi ve donanım iletişiminin temeli.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">◈</div><h3>MN AI</h3>
+      <p>Doğal dil, akıllı yardım ve cihazla etkileşim için tasarlanan yapay zekâ sistemi.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">⬡</div><h3>MN Sentinel</h3>
+      <p>Tehdit tespiti ve sistem güvenliği için planlanan güvenlik odaklı yapay zekâ.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">◇</div><h3>MN Privacy Shield</h3>
+      <p>Uygulama izinleri ve kişisel verilerin korunmasına odaklanan gizlilik katmanı.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">▦</div><h3>MoNarch UI</h3>
+      <p>Akıcı animasyonlar, Liquid Glass yaklaşımı ve kişiselleştirilebilir arayüz.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">⬢</div><h3>MN Nexus</h3>
+      <p>Uygulamaların keşfedilmesi ve dağıtılması için planlanan uygulama platformu.</p>
+    </article>
+  </div>
+</section>
+
+<section id="gelisim">
+  <h2 class="section-title">Geliştirme Günlüğü</h2>
+  <p class="section-desc">MoNarch OS'nin gelişimini adım adım burada paylaşacağız.</p>
+  <div class="updates">
+    <div class="update">
+      <small>EXE 1 · KERNEL</small>
+      <h3>ARM64 Kernel geliştirmesi</h3>
+      <p>İşlem yönetimi, cooperative ve preemptive scheduler, öncelik yönetimi ve bellek testleri üzerinde çalışılıyor.</p>
+    </div>
+    <div class="update">
+      <small>SONRAKİ AŞAMALAR</small>
+      <h3>Yeni sistem bileşenleri</h3>
+      <p>Dosya sistemi, donanım katmanı, güvenlik ve grafik altyapısı yol haritasında.</p>
+    </div>
+  </div>
+</section>
+
+<section id="yolharitasi">
+  <div class="banner">
+    <div class="eyebrow">BUILD. SECURE. EVOLVE.</div>
+    <h2 class="section-title">Gelecek adım adım inşa ediliyor.</h2>
+    <p class="section-desc">MoNarch OS'nin geliştirme sürecini takip etmek için bu sayfayı ziyaret edebilirsin.</p>
+    <a class="btn primary" href="#gelisim">Geliştirme sürecini incele →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo">♛ MoNarch<span> OS</span></div>
+  <p>Build. Secure. Evolve.</p>
+  <p>© 2026 MoNarch OS Project. Tüm hakları saklıdır.</p>
+  <p>Bağımsız bir işletim sistemi geliştirme projesi.</p>
+</footer>
+</body>
+</html>
